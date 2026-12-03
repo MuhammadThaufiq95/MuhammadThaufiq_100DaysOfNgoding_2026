@@ -1,5 +1,5 @@
 /*
- * Day 93: Printing using a void method
+ * Day 93: (Latihan) Printing using a void method
  */
 package pkg100daysofngoding;
 
