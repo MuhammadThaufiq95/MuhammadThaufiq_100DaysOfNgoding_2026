@@ -33,7 +33,7 @@ public class Day100 {
                 }
             }
             System.out.println();
-            sc.close();
         }
+        sc.close();
     }
 }
