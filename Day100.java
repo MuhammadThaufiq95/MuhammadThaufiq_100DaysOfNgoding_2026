@@ -8,6 +8,8 @@ public class Day100 {
         
         int n = sc.nextInt();
         
+        boolean first = true;
+        
         if (n <= 0) {
             System.err.println("Invalid input");
             sc.close();
@@ -16,20 +18,23 @@ public class Day100 {
             System.out.print("Genap : ");
             for (int i = 1; i <= n; i++) {
                 if (i % 2 == 0) {
-                    System.out.print(i);
-                    if (i < n) {
+                    if (!first) {
                         System.out.print(" ");
                     }
+                    System.out.print(i);
+                    first = false;
                 }
             }
             System.out.println();
             System.out.print("Ganjil: ");
+            first = true;
             for (int i = 1; i <= n; i++) {
                 if (i % 2 != 0) {
-                    System.out.print(i);
-                    if (i < n) {
+                    if (!first) {
                         System.out.print(" ");
                     }
+                    System.out.print(i);
+                    first = false;
                 }
             }
             System.out.println();
